@@ -35,11 +35,6 @@
   "sub": "Semiconductors"
  },
  {
-  "ticker": "AES",
-  "sector": "XLU",
-  "sub": "Independent Power Producers & Energy Traders"
- },
- {
   "ticker": "AFL",
   "sector": "XLF",
   "sub": "Life & Health Insurance"
@@ -308,11 +303,6 @@
   "ticker": "BBY",
   "sector": "XLY",
   "sub": "Computer & Electronics Retail"
- },
- {
-  "ticker": "TECH",
-  "sector": "XLV",
-  "sub": "Life Sciences Tools & Services"
  },
  {
   "ticker": "BIIB",
@@ -1970,6 +1960,11 @@
   "sub": "Investment Banking & Brokerage"
  },
  {
+  "ticker": "RKT",
+  "sector": "XLF",
+  "sub": "Commercial & Residential Mortgage Finance"
+ },
+ {
   "ticker": "ROK",
   "sector": "XLI",
   "sub": "Electrical Components & Equipment"
@@ -2038,6 +2033,11 @@
   "ticker": "NOW",
   "sector": "XLK",
   "sub": "Systems Software"
+ },
+ {
+  "ticker": "SN",
+  "sector": "XLY",
+  "sub": "Household Appliances"
  },
  {
   "ticker": "SHW",
