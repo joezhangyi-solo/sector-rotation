@@ -65,11 +65,6 @@
   "sub": "Specialty Chemicals"
  },
  {
-  "ticker": "ARE",
-  "sector": "XLRE",
-  "sub": "Office REITs"
- },
- {
   "ticker": "ALGN",
   "sector": "XLV",
   "sub": "Health Care Supplies"
@@ -483,6 +478,11 @@
   "ticker": "CHTR",
   "sector": "XLC",
   "sub": "Cable & Satellite"
+ },
+ {
+  "ticker": "LNG",
+  "sector": "XLE",
+  "sub": "Oil & Gas Storage & Transportation"
  },
  {
   "ticker": "CVX",
@@ -1600,11 +1600,6 @@
   "sub": "Investment Banking & Brokerage"
  },
  {
-  "ticker": "MOS",
-  "sector": "XLB",
-  "sub": "Fertilizers & Agricultural Chemicals"
- },
- {
   "ticker": "MSI",
   "sector": "XLK",
   "sub": "Communications Equipment"
@@ -1968,6 +1963,11 @@
   "ticker": "ROK",
   "sector": "XLI",
   "sub": "Electrical Components & Equipment"
+ },
+ {
+  "ticker": "ROIV",
+  "sector": "XLV",
+  "sub": "Biotechnology"
  },
  {
   "ticker": "ROL",
